@@ -1,0 +1,71 @@
+Guía de Uso del Proyecto Flask: DiabetesZero
+============================================
+
+1. Requisitos Previos
+---------------------
+Antes de ejecutar este proyecto, asegúrate de tener lo siguiente instalado en tu computadora:
+
+- Python 3.7 o superior: https://www.python.org/downloads/
+- Flask: puedes instalarlo ejecutando el siguiente comando en tu terminal o consola:
+
+    pip install flask
+
+2. Estructura de Carpetas del Proyecto
+--------------------------------------
+El proyecto debe tener la siguiente estructura de carpetas y archivos:
+
+DiabetesZero/
+│
+├── main.py
+├── instrucciones.txt
+│
+├── templates/
+│   ├── index.html
+│   ├── login.html
+│   └── registro.html
+│
+└── static/
+    ├── css/
+    │   └── style.css
+    └── js/
+        └── main.js
+
+3. Cómo Ejecutar el Servidor
+----------------------------
+Para iniciar el servidor Flask, abre una terminal en la carpeta del proyecto y ejecuta:
+
+    python main.py
+
+Esto iniciará el servidor en modo desarrollo.
+
+4. Cómo Acceder a la Página Principal
+-------------------------------------
+Una vez que el servidor esté corriendo, abre tu navegador y visita:
+
+    http://127.0.0.1:5000
+
+Ahí verás la página principal (landing page) de DiabetesZero.
+
+5. Rutas Disponibles
+--------------------
+- `/` : Página de inicio (landing page).
+- `/login` : Formulario para iniciar sesión.
+- `/registro` : Formulario para crear una nueva cuenta.
+
+6. Qué Hace Cada Archivo
+------------------------
+- `main.py` : Archivo principal del backend. Define las rutas y la lógica del servidor Flask.
+- `index.html` : Página de inicio con información sobre DiabetesZero.
+- `login.html` : Formulario para que los usuarios inicien sesión.
+- `registro.html` : Formulario para que los usuarios se registren.
+- `style.css` : Archivo de estilos para toda la aplicación. Se encuentra en `static/css/`.
+- `main.js` : Archivo JavaScript para validaciones y animaciones. Se encuentra en `static/js/`.
+
+7. Notas Adicionales
+--------------------
+- Este proyecto guarda los usuarios en memoria (en un diccionario dentro de `main.py`).
+- Si reinicias el servidor, los usuarios registrados se perderán.
+- Para un proyecto real, se recomienda conectar una base de datos como SQLite, MySQL o PostgreSQL.
+- Puedes mejorar la seguridad usando contraseñas encriptadas y sesiones de usuario.
+
+¡Listo! Ya puedes comenzar a usar y personalizar tu aplicación DiabetesZero.

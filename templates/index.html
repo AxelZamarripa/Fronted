@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DiabetesZero</title>
+  <!-- Estilos -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <!-- Fuente opcional -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">DiabetesZero</div>
+    <nav>
+      <a href="#features">Características</a>
+      <a href="#testimonios">Testimonios</a>
+      <a href="#cta">Comenzar</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Prevención Inteligente de Diabetes</h1>
+    <p>Analiza tus hábitos con IA y reduce tu riesgo.</p>
+    <a href="/registro" class="btn">Comenzar Ahora</a>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="features">
+    <div class="card">
+      <h3>Registro Diario</h3>
+      <p>Alimentación, actividad física, estrés y sueño.</p>
+    </div>
+    <div class="card">
+      <h3>Análisis con IA</h3>
+      <p>Calcula tu nivel de riesgo personalizado.</p>
+    </div>
+    <div class="card">
+      <h3>Retroalimentación</h3>
+      <p>Alertas y recomendaciones específicas.</p>
+    </div>
+    <div class="card">
+      <h3>Educación Continua</h3>
+      <p>Chatbot educativo disponible 24/7.</p>
+    </div>
+  </section>
+
+  <!-- Testimonios -->
+  <section id="testimonios" class="testimonios">
+    <h2>Lo que dicen nuestros usuarios</h2>
+    <blockquote>"Gracias a DiabetesZero cambié mis hábitos y reduje mi riesgo."</blockquote>
+    <blockquote>"El análisis con IA me dio claridad sobre mi salud."</blockquote>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" class="cta">
+    <h2>Empieza tu camino hacia una vida más saludable</h2>
+    <a href="/registro" class="btn">Registrarme</a>
+    <a href="/login" class="btn-secondary">Ya tengo cuenta</a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 DiabetesZero – ITPA</p>
+  </footer>
+
+  <!-- Script -->
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
